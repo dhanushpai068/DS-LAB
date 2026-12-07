@@ -1,5 +1,6 @@
 # DS-LAB
 
+##DsLabPrograms contains all the programs in a word doc with output screenshot
 1.Stack Operations 
 
 2.Infix to Postfix
@@ -25,6 +26,8 @@
 12.Leet code problems(q1-q3)
 
 13.Binary Search tree program and additional 1,2,3
+
+14.BFS,DFS,Hash Table
 
 
 
