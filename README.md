@@ -1,6 +1,6 @@
 # DS-LAB
 
-##DsLabPrograms contains all the programs in a word doc with output screenshot
+## DsLabPrograms contains all the programs in a word doc with output screenshot
 1.Stack Operations 
 
 2.Infix to Postfix
